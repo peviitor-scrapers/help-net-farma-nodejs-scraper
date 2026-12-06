@@ -10,17 +10,17 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR PICTOR ROSENTHAL, NR.14, CAM. 2, ET.2, AP.3 |
 | Website | [https://www.helpnet.ro](https://www.helpnet.ro) |
 | Careers | [https://careers.phoenixgroup.eu/HelpNet/](https://careers.phoenixgroup.eu/HelpNet/) |
-| Last Scraped | 2026-12-05 |
+| Last Scraped | 2026-12-06 |
 
 ## Current Job Listings (10)
 
-_Generated: 2026-12-05T14:47:58.579Z_
+_Generated: 2026-12-06T14:46:28.834Z_
 
-### Pharmacy Manager
+### Pharmacist
 
-- **URL:** [https://careers.phoenixgroup.eu/HelpNet/job/Pucioasa-Pharmacy-Manager-DB/1368208255/](https://careers.phoenixgroup.eu/HelpNet/job/Pucioasa-Pharmacy-Manager-DB/1368208255/)
+- **URL:** [https://careers.phoenixgroup.eu/HelpNet/job/Timisoara-Pharmacist-TM/1363544155/](https://careers.phoenixgroup.eu/HelpNet/job/Timisoara-Pharmacist-TM/1363544155/)
 - **Work Mode:** on-site
-- **Location:** Pucioasa
+- **Location:** Timisoara
 - **Status:** scraped
 
 ### Farmacist Șef
@@ -60,23 +60,16 @@ _Generated: 2026-12-05T14:47:58.579Z_
 
 ### Social Media Expert
 
-- **URL:** [https://careers.phoenixgroup.eu/HelpNet/job/Balote%C8%99ti-Social-Media-Expert-IF/1374157355/](https://careers.phoenixgroup.eu/HelpNet/job/Balote%C8%99ti-Social-Media-Expert-IF/1374157355/)
-- **Work Mode:** on-site
-- **Location:** Balotești
-- **Status:** scraped
-
-### Social Media Expert
-
 - **URL:** [https://careers.phoenixgroup.eu/HelpNet/job/Balotesti-Social-Media-Expert-IF/1374157255/](https://careers.phoenixgroup.eu/HelpNet/job/Balotesti-Social-Media-Expert-IF/1374157255/)
 - **Work Mode:** on-site
 - **Location:** Balotesti
 - **Status:** scraped
 
-### Pharmacist
+### Social Media Expert
 
-- **URL:** [https://careers.phoenixgroup.eu/HelpNet/job/Timisoara-Pharmacist-TM/1363544155/](https://careers.phoenixgroup.eu/HelpNet/job/Timisoara-Pharmacist-TM/1363544155/)
+- **URL:** [https://careers.phoenixgroup.eu/HelpNet/job/Balote%C8%99ti-Social-Media-Expert-IF/1374157355/](https://careers.phoenixgroup.eu/HelpNet/job/Balote%C8%99ti-Social-Media-Expert-IF/1374157355/)
 - **Work Mode:** on-site
-- **Location:** Timisoara
+- **Location:** Balotești
 - **Status:** scraped
 
 ### Farmacist
@@ -84,4 +77,11 @@ _Generated: 2026-12-05T14:47:58.579Z_
 - **URL:** [https://careers.phoenixgroup.eu/HelpNet/job/Timi%C8%99oara-Farmacist-TM/1363544355/](https://careers.phoenixgroup.eu/HelpNet/job/Timi%C8%99oara-Farmacist-TM/1363544355/)
 - **Work Mode:** on-site
 - **Location:** Timișoara
+- **Status:** scraped
+
+### Pharmacy Manager
+
+- **URL:** [https://careers.phoenixgroup.eu/HelpNet/job/Pucioasa-Pharmacy-Manager-DB/1368208255/](https://careers.phoenixgroup.eu/HelpNet/job/Pucioasa-Pharmacy-Manager-DB/1368208255/)
+- **Work Mode:** on-site
+- **Location:** Pucioasa
 - **Status:** scraped
