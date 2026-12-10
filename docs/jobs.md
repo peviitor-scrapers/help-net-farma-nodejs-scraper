@@ -10,11 +10,25 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR PICTOR ROSENTHAL, NR.14, CAM. 2, ET.2, AP.3 |
 | Website | [https://www.helpnet.ro](https://www.helpnet.ro) |
 | Careers | [https://careers.phoenixgroup.eu/HelpNet/](https://careers.phoenixgroup.eu/HelpNet/) |
-| Last Scraped | 2026-12-09 |
+| Last Scraped | 2026-12-10 |
 
 ## Current Job Listings (10)
 
-_Generated: 2026-12-09T19:31:29.655Z_
+_Generated: 2026-12-10T21:30:26.221Z_
+
+### Pharmacy Manager
+
+- **URL:** [https://careers.phoenixgroup.eu/HelpNet/job/Pucioasa-Pharmacy-Manager-DB/1368208255/](https://careers.phoenixgroup.eu/HelpNet/job/Pucioasa-Pharmacy-Manager-DB/1368208255/)
+- **Work Mode:** on-site
+- **Location:** Pucioasa
+- **Status:** scraped
+
+### Farmacist Șef
+
+- **URL:** [https://careers.phoenixgroup.eu/HelpNet/job/Pucioasa-Farmacist-%C8%98ef-DB/1368208455/](https://careers.phoenixgroup.eu/HelpNet/job/Pucioasa-Farmacist-%C8%98ef-DB/1368208455/)
+- **Work Mode:** on-site
+- **Location:** Pucioasa
+- **Status:** scraped
 
 ### Business Analyst Lead
 
@@ -58,13 +72,6 @@ _Generated: 2026-12-09T19:31:29.655Z_
 - **Location:** Balotesti
 - **Status:** scraped
 
-### Farmacist Șef
-
-- **URL:** [https://careers.phoenixgroup.eu/HelpNet/job/Pucioasa-Farmacist-%C8%98ef-DB/1368208455/](https://careers.phoenixgroup.eu/HelpNet/job/Pucioasa-Farmacist-%C8%98ef-DB/1368208455/)
-- **Work Mode:** on-site
-- **Location:** Pucioasa
-- **Status:** scraped
-
 ### Farmacist
 
 - **URL:** [https://careers.phoenixgroup.eu/HelpNet/job/Timi%C8%99oara-Farmacist-TM/1363544355/](https://careers.phoenixgroup.eu/HelpNet/job/Timi%C8%99oara-Farmacist-TM/1363544355/)
@@ -77,11 +84,4 @@ _Generated: 2026-12-09T19:31:29.655Z_
 - **URL:** [https://careers.phoenixgroup.eu/HelpNet/job/Timisoara-Pharmacist-TM/1363544155/](https://careers.phoenixgroup.eu/HelpNet/job/Timisoara-Pharmacist-TM/1363544155/)
 - **Work Mode:** on-site
 - **Location:** Timisoara
-- **Status:** scraped
-
-### Pharmacy Manager
-
-- **URL:** [https://careers.phoenixgroup.eu/HelpNet/job/Pucioasa-Pharmacy-Manager-DB/1368208255/](https://careers.phoenixgroup.eu/HelpNet/job/Pucioasa-Pharmacy-Manager-DB/1368208255/)
-- **Work Mode:** on-site
-- **Location:** Pucioasa
 - **Status:** scraped
