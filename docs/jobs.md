@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR PICTOR ROSENTHAL, NR.14, CAM. 2, ET.2, AP.3 |
 | Website | [https://www.helpnet.ro](https://www.helpnet.ro) |
 | Careers | [https://careers.phoenixgroup.eu/HelpNet/](https://careers.phoenixgroup.eu/HelpNet/) |
-| Last Scraped | 2026-12-12 |
+| Last Scraped | 2026-12-13 |
 
 ## Current Job Listings (10)
 
-_Generated: 2026-12-12T21:09:14.803Z_
+_Generated: 2026-12-13T20:29:40.149Z_
 
 ### Pharmacist
 
@@ -39,13 +39,6 @@ _Generated: 2026-12-12T21:09:14.803Z_
 
 ### Business Analyst Lead
 
-- **URL:** [https://careers.phoenixgroup.eu/HelpNet/job/Balotesti-Business-Analyst-Lead-IF/1377636755/](https://careers.phoenixgroup.eu/HelpNet/job/Balotesti-Business-Analyst-Lead-IF/1377636755/)
-- **Work Mode:** on-site
-- **Location:** Balotesti
-- **Status:** scraped
-
-### Business Analyst Lead
-
 - **URL:** [https://careers.phoenixgroup.eu/HelpNet/job/Balote%C8%99ti-Business-Analyst-Lead-IF/1377636855/](https://careers.phoenixgroup.eu/HelpNet/job/Balote%C8%99ti-Business-Analyst-Lead-IF/1377636855/)
 - **Work Mode:** on-site
 - **Location:** Balotești
@@ -58,18 +51,11 @@ _Generated: 2026-12-12T21:09:14.803Z_
 - **Location:** Balotești
 - **Status:** scraped
 
-### HR Specialist
+### Business Analyst Lead
 
-- **URL:** [https://careers.phoenixgroup.eu/HelpNet/job/Balotesti-HR-Specialist-IF/1373124655/](https://careers.phoenixgroup.eu/HelpNet/job/Balotesti-HR-Specialist-IF/1373124655/)
+- **URL:** [https://careers.phoenixgroup.eu/HelpNet/job/Balotesti-Business-Analyst-Lead-IF/1377636755/](https://careers.phoenixgroup.eu/HelpNet/job/Balotesti-Business-Analyst-Lead-IF/1377636755/)
 - **Work Mode:** on-site
 - **Location:** Balotesti
-- **Status:** scraped
-
-### HR Specialist
-
-- **URL:** [https://careers.phoenixgroup.eu/HelpNet/job/Balote%C8%99ti-HR-Specialist-IF/1373124755/](https://careers.phoenixgroup.eu/HelpNet/job/Balote%C8%99ti-HR-Specialist-IF/1373124755/)
-- **Work Mode:** on-site
-- **Location:** Balotești
 - **Status:** scraped
 
 ### Social Media Expert
@@ -84,4 +70,18 @@ _Generated: 2026-12-12T21:09:14.803Z_
 - **URL:** [https://careers.phoenixgroup.eu/HelpNet/job/Timi%C8%99oara-Farmacist-TM/1363544355/](https://careers.phoenixgroup.eu/HelpNet/job/Timi%C8%99oara-Farmacist-TM/1363544355/)
 - **Work Mode:** on-site
 - **Location:** Timișoara
+- **Status:** scraped
+
+### HR Specialist
+
+- **URL:** [https://careers.phoenixgroup.eu/HelpNet/job/Balote%C8%99ti-HR-Specialist-IF/1373124755/](https://careers.phoenixgroup.eu/HelpNet/job/Balote%C8%99ti-HR-Specialist-IF/1373124755/)
+- **Work Mode:** on-site
+- **Location:** Balotești
+- **Status:** scraped
+
+### HR Specialist
+
+- **URL:** [https://careers.phoenixgroup.eu/HelpNet/job/Balotesti-HR-Specialist-IF/1373124655/](https://careers.phoenixgroup.eu/HelpNet/job/Balotesti-HR-Specialist-IF/1373124655/)
+- **Work Mode:** on-site
+- **Location:** Balotesti
 - **Status:** scraped
