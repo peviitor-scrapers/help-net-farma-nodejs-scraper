@@ -10,15 +10,29 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR PICTOR ROSENTHAL, NR.14, CAM. 2, ET.2, AP.3 |
 | Website | [https://www.helpnet.ro](https://www.helpnet.ro) |
 | Careers | [https://careers.phoenixgroup.eu/HelpNet/](https://careers.phoenixgroup.eu/HelpNet/) |
-| Last Scraped | 2026-12-14 |
+| Last Scraped | 2026-12-16 |
 
 ## Current Job Listings (10)
 
-_Generated: 2026-12-14T23:40:23.334Z_
+_Generated: 2026-12-16T01:40:16.518Z_
 
 ### Business Analyst Lead
 
 - **URL:** [https://careers.phoenixgroup.eu/HelpNet/job/Balotesti-Business-Analyst-Lead-IF/1377636755/](https://careers.phoenixgroup.eu/HelpNet/job/Balotesti-Business-Analyst-Lead-IF/1377636755/)
+- **Work Mode:** on-site
+- **Location:** Balotesti
+- **Status:** scraped
+
+### Social Media Expert
+
+- **URL:** [https://careers.phoenixgroup.eu/HelpNet/job/Balote%C8%99ti-Social-Media-Expert-IF/1374157355/](https://careers.phoenixgroup.eu/HelpNet/job/Balote%C8%99ti-Social-Media-Expert-IF/1374157355/)
+- **Work Mode:** on-site
+- **Location:** Balotești
+- **Status:** scraped
+
+### Social Media Expert
+
+- **URL:** [https://careers.phoenixgroup.eu/HelpNet/job/Balotesti-Social-Media-Expert-IF/1374157255/](https://careers.phoenixgroup.eu/HelpNet/job/Balotesti-Social-Media-Expert-IF/1374157255/)
 - **Work Mode:** on-site
 - **Location:** Balotesti
 - **Status:** scraped
@@ -42,13 +56,6 @@ _Generated: 2026-12-14T23:40:23.334Z_
 - **URL:** [https://careers.phoenixgroup.eu/HelpNet/job/Balote%C8%99ti-HR-Specialist-IF/1373124755/](https://careers.phoenixgroup.eu/HelpNet/job/Balote%C8%99ti-HR-Specialist-IF/1373124755/)
 - **Work Mode:** on-site
 - **Location:** Balotești
-- **Status:** scraped
-
-### Social Media Expert
-
-- **URL:** [https://careers.phoenixgroup.eu/HelpNet/job/Balotesti-Social-Media-Expert-IF/1374157255/](https://careers.phoenixgroup.eu/HelpNet/job/Balotesti-Social-Media-Expert-IF/1374157255/)
-- **Work Mode:** on-site
-- **Location:** Balotesti
 - **Status:** scraped
 
 ### Pharmacist
@@ -77,11 +84,4 @@ _Generated: 2026-12-14T23:40:23.334Z_
 - **URL:** [https://careers.phoenixgroup.eu/HelpNet/job/Timi%C8%99oara-Farmacist-TM/1363544355/](https://careers.phoenixgroup.eu/HelpNet/job/Timi%C8%99oara-Farmacist-TM/1363544355/)
 - **Work Mode:** on-site
 - **Location:** Timișoara
-- **Status:** scraped
-
-### Social Media Expert
-
-- **URL:** [https://careers.phoenixgroup.eu/HelpNet/job/Balote%C8%99ti-Social-Media-Expert-IF/1374157355/](https://careers.phoenixgroup.eu/HelpNet/job/Balote%C8%99ti-Social-Media-Expert-IF/1374157355/)
-- **Work Mode:** on-site
-- **Location:** Balotești
 - **Status:** scraped
