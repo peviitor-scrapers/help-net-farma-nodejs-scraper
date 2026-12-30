@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR PICTOR ROSENTHAL, NR.14, CAM. 2, ET.2, AP.3 |
 | Website | [https://www.helpnet.ro](https://www.helpnet.ro) |
 | Careers | [https://careers.phoenixgroup.eu/HelpNet/](https://careers.phoenixgroup.eu/HelpNet/) |
-| Last Scraped | 2026-12-29 |
+| Last Scraped | 2026-12-30 |
 
 ## Current Job Listings (7)
 
-_Generated: 2026-12-29T14:04:58.213Z_
+_Generated: 2026-12-30T13:16:35.509Z_
 
 ### Customer Trade Activation Specialist
 
@@ -23,11 +23,18 @@ _Generated: 2026-12-29T14:04:58.213Z_
 - **Location:** Balotesti
 - **Status:** scraped
 
-### Farmacist
+### HR Specialist
 
-- **URL:** [https://careers.phoenixgroup.eu/HelpNet/job/Timi%C8%99oara-Farmacist-TM/1363544355/](https://careers.phoenixgroup.eu/HelpNet/job/Timi%C8%99oara-Farmacist-TM/1363544355/)
+- **URL:** [https://careers.phoenixgroup.eu/HelpNet/job/Balote%C8%99ti-HR-Specialist-IF/1373124755/](https://careers.phoenixgroup.eu/HelpNet/job/Balote%C8%99ti-HR-Specialist-IF/1373124755/)
 - **Work Mode:** on-site
-- **Location:** Timișoara
+- **Location:** Balotești
+- **Status:** scraped
+
+### HR Specialist
+
+- **URL:** [https://careers.phoenixgroup.eu/HelpNet/job/Balotesti-HR-Specialist-IF/1373124655/](https://careers.phoenixgroup.eu/HelpNet/job/Balotesti-HR-Specialist-IF/1373124655/)
+- **Work Mode:** on-site
+- **Location:** Balotesti
 - **Status:** scraped
 
 ### Farmacist Șef
@@ -51,16 +58,9 @@ _Generated: 2026-12-29T14:04:58.213Z_
 - **Location:** Pucioasa
 - **Status:** scraped
 
-### HR Specialist
+### Farmacist
 
-- **URL:** [https://careers.phoenixgroup.eu/HelpNet/job/Balotesti-HR-Specialist-IF/1373124655/](https://careers.phoenixgroup.eu/HelpNet/job/Balotesti-HR-Specialist-IF/1373124655/)
+- **URL:** [https://careers.phoenixgroup.eu/HelpNet/job/Timi%C8%99oara-Farmacist-TM/1363544355/](https://careers.phoenixgroup.eu/HelpNet/job/Timi%C8%99oara-Farmacist-TM/1363544355/)
 - **Work Mode:** on-site
-- **Location:** Balotesti
-- **Status:** scraped
-
-### HR Specialist
-
-- **URL:** [https://careers.phoenixgroup.eu/HelpNet/job/Balote%C8%99ti-HR-Specialist-IF/1373124755/](https://careers.phoenixgroup.eu/HelpNet/job/Balote%C8%99ti-HR-Specialist-IF/1373124755/)
-- **Work Mode:** on-site
-- **Location:** Balotești
+- **Location:** Timișoara
 - **Status:** scraped
